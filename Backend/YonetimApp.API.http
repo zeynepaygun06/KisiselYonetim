@@ -1,0 +1,6 @@
+@YonetimApp.API_HostAddress = http://localhost:5229
+
+GET {{YonetimApp.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
